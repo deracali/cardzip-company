@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="keywords" content="Cardzip Login">
+    <meta name="description" content="Cardzip Login Page">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <title>Signup - Cardzip</title>
+
+    <link rel="icon" type="image/png" href="assets/img/logo/cardzip-logo.png">
+      <link rel="apple-touch-icon" sizes="180x180" href="assets/img/logo/cardzip-logo.png">
+
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+    <!-- Animate Css -->
+    <link rel="stylesheet" href="assets/css/plugins/animate.min.css">
+
+    <!-- Swiper Css -->
+    <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Venobox Css -->
+    <link rel="stylesheet" href="assets/css/plugins/venobox.min.css">
+
+    <!-- Style -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Responsive -->
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+</head>
+<style>
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.mobile-menu-bar {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 80%;
+  height: 100%;
+  background: #fff;
+  box-shadow: -2px 0 8px rgba(0,0,0,0.15);
+  transition: right 0.3s ease;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.mobile-menu-bar.active {
+  right: 0;
+}
+
+.close-mobile {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+.mobile-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mobile-nav li {
+  border-top: 1px solid #e5e5e5;
+}
+
+.mobile-nav li:last-child {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.mobile-nav a {
+  display: block;
+  padding: 15px 0;
+  color: #333;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.mobile-nav a:hover {
+  color: #007bff;
+}
+
+/* Login Page Specific Styles */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 120px 20px 20px;
+}
+
+.login-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 40px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-logo {
+    margin-bottom: 20px;
+}
+
+.login-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.login-subtitle {
+    color: #666;
+    font-size: 16px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 500;
+}
+
+.form-control {
+    width: 100%;
+    padding: 15px 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.password-field {
+    position: relative;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #666;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-check-input {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+}
+
+.form-check-label {
+    color: #666;
+    font-size: 14px;
+    margin: 0;
+}
+
+.forgot-link {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.forgot-link:hover {
+    color: #0056b3;
+}
+
+.login-btn {
+    width: 100%;
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.login-btn:hover {
+    background: #0056b3;
+}
+
+.divider {
+    text-align: center;
+    margin: 25px 0;
+    position: relative;
+}
+
+.divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: #e9ecef;
+}
+
+.divider span {
+    background: white;
+    padding: 0 15px;
+    color: #666;
+    font-size: 14px;
+}
+
+.social-login {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.social-btn {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #333;
+}
+
+.social-btn:hover {
+    border-color: #007bff;
+    color: #007bff;
+}
+
+.signup-link {
+    text-align: center;
+    margin-top: 25px;
+    color: #666;
+}
+
+.signup-link a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.signup-link a:hover {
+    color: #0056b3;
+}
+
+/* Alert Styles */
+.alert {
+    border-radius: 8px;
+    border: none;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+}
+
+.alert-success {
+    background: rgba(40, 167, 69, 0.1);
+    color: #28a745;
+}
+
+.alert-danger {
+    background: rgba(220, 53, 69, 0.1);
+    color: #dc3545;
+}
+
+/* Form Validation */
+.form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+.form-control.is-valid {
+    border-color: #28a745;
+}
+
+.invalid-feedback {
+    display: block;
+    color: #dc3545;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Loading State */
+.login-btn.loading {
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+.login-btn .spinner {
+    display: none;
+    width: 16px;
+    height: 16px;
+    border: 2px solid transparent;
+    border-top: 2px solid white;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+.login-btn.loading .spinner {
+    display: block;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .login-card {
+        margin: 20px;
+        padding: 30px 25px;
+    }
+
+    .login-title {
+        font-size: 24px;
+    }
+
+    .social-login {
+        flex-direction: column;
+    }
+}
+
+.footer-section.v2::before {
+    position: absolute;
+    content: "";
+    width: 30%;
+    height: 175px;
+    left: 0;
+    bottom: 0;
+    background: #1e1e1e4f;
+}
+
+.footer-main.v2::before {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: -15px;
+    height: 100%;
+    width: 100vw;
+  background: #1e1e1e4f;
+    z-index: -1;
+}
+</style>
+
+<body>
+
+    <div id="main-wrapper">
+        <header>
+            <!-- Manu Bar Start -->
+            <div class="menu-bar v2">
+                <div class="container">
+                    <div class="menu-content">
+                        <div class="menu-logo">
+                            <a href="index.html"><img src="assets/img/logo/cardzip-logo.png" alt="logo"></a>
+                        </div>
+                        <nav class="main-menu">
+                            <ul>
+                                <li class="active">
+                                    <a href="index.html">Home</a>
+                                </li>
+                                <li><a href="contact.html">Contact</a></li>
+                                  <li><a href="profile.html">Profile</a></li>
+                                    <li><a href="trade.html">Trade</a></li>
+                                    <li><a href="signup.html" id="authLink">Sign Up</a></li>
+                            </ul>
+                        </nav>
+                        <div class="menu-right">
+                            <ul class="right-menur-btns">
+                                <li>
+                                    <a href="trade.html" class="link-anime v5 round-border-sm">Get started <i class="fa-solid fa-arrow-right"></i></a>
+                                </li>
+                                <li class="d-lg-none">
+                                    <button class="mobile-btns"><i class="fas fa-bars"></i></button>
+                                </li>
+                            </ul>
+                            <div class="mobile-menu-bar">
+                                <div class="mobile-content">
+                                    <button class="close-mobile"><i class="fa-solid fa-xmark"></i></button>
+                                    <ul class="mobile-nav">
+                                        <li><a href="index.html">Home</a></li>
+                                        <li><a href="contact.html">Contact</a></li>
+                                          <li><a href="profile.html">Profile</a></li>
+                                            <li><a href="trade.html">Trade</a></li>
+                                          <li><a href="signup.html" id="authLinkMobile">Sign Up</a></li>
+                                    </ul>
+                                    <ul class="social-link">
+                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Manu Bar End -->
+        </header>
+
+        <main class="bg-color-1">
+            <section class="body-bg-1" style="padding-bottom:200px" data-background="assets/img/bg-shap/v1/01.png">
+                <!-- Login Section Start -->
+                <div class="login-container">
+                    <div class="login-card wow animate__fadeInUp" data-wow-duration="0.8s">
+                        <div class="login-header">
+                            <div class="login-logo">
+                                <img src="assets/img/logo/cardzip-logo.png" alt="logo" style="height: 50px;">
+                            </div>
+                            <h2 class="login-title font-v4">Welcome</h2>
+                            <p class="login-subtitle">Sign Up to your Cardzip account</p>
+                        </div>
+
+                        <div id="loginAlert" class="alert" style="display: none;"></div>
+
+  <form id="registerForm" novalidate>
+      <!-- First Name -->
+      <div class="form-group">
+          <label for="firstName" class="form-label">First Name</label>
+          <input type="text" class="form-control" name="firstName" id="firstName" placeholder="Enter your first name" required>
+          <div class="invalid-feedback"></div>
+      </div>
+
+      <!-- Last Name -->
+      <div class="form-group">
+          <label for="lastName" class="form-label">Last Name</label>
+          <input type="text" class="form-control" name="lastName" id="lastName" placeholder="Enter your last name" required>
+          <div class="invalid-feedback"></div>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+          <label for="email" class="form-label">Email Address</label>
+          <input type="email" class="form-control" name="email" id="email" placeholder="Enter your email" required>
+          <div class="invalid-feedback"></div>
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+          <label for="password" class="form-label">Password</label>
+          <div class="password-field">
+              <input type="password" class="form-control" name="password" id="password" placeholder="Enter your password" required>
+              <button type="button" class="password-toggle" id="togglePassword">
+                  <i class="fa-solid fa-eye"></i>
+              </button>
+          </div>
+          <div class="invalid-feedback"></div>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="form-group">
+          <label for="confirmPassword" class="form-label">Confirm Password</label>
+          <div class="password-field">
+              <input type="password" class="form-control" name="confirmPassword" id="confirmPassword" placeholder="Confirm your password" required>
+              <button type="button" class="password-toggle" id="toggleConfirmPassword">
+                  <i class="fa-solid fa-eye"></i>
+              </button>
+          </div>
+          <div class="invalid-feedback"></div>
+      </div>
+
+      <!-- Account Number -->
+      <div class="form-group">
+          <label for="accountNumber" class="form-label">Account Number</label>
+          <input type="text" class="form-control" name="accountNumber" id="accountNumber" placeholder="Enter your account number" required>
+          <div class="invalid-feedback"></div>
+      </div>
+
+      <!-- Account Name -->
+      <div class="form-group">
+          <label for="accountName" class="form-label">Account Name</label>
+          <input type="text" class="form-control" name="accountName" id="accountName" placeholder="Enter your account name" required>
+          <div class="invalid-feedback"></div>
+      </div>
+
+      <!-- Bank Name -->
+      <div class="form-group">
+          <label for="bankName" class="form-label">Bank Name</label>
+          <input type="text" class="form-control" name="bankName" id="bankName" placeholder="Enter your bank name" required>
+          <div class="invalid-feedback"></div>
+      </div>
+
+      <!-- Referrer (Optional) -->
+      <div class="form-group">
+          <label for="referrer" class="form-label">Referrer (Optional)</label>
+          <input type="text" class="form-control" name="referrer" id="referrer" placeholder="Enter referrer code (if any)">
+          <div class="invalid-feedback"></div>
+      </div>
+
+      <div class="remember-forgot">
+          <div class="form-check">
+              <input type="checkbox" class="form-check-input" id="remember">
+              <label for="remember" class="form-check-label">Remember me</label>
+          </div>
+      </div>
+
+      <button type="submit" class="login-btn">
+          <span class="spinner"></span>
+          <i class="fa-solid fa-user-plus"></i>
+          Sign Up
+      </button>
+  </form>
+
+
+                        <div class="signup-link">
+                            have an account? <a href="signin.html">Sign In</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Login Section End -->
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-section v1 pt-sm-50 pb-sm-50 pt-130 pb-130 pt-md-70 pb-md-70 pt-lg-100 pb-lg-100">
+
+                <div class="info-footer">
+                    <div class="container">
+                        <div class="info-footer-content">
+                            <div class="footer-widget">
+                                <div class="footer-widget-content">
+                                    <div class="footer-logo">
+                                        <a href="index.html"><img src="assets/img/logo/cardzip-logo-white.png" alt="Logo"></a>
+                                    </div>
+                                    <div class="social-profile">
+                                        <h6 class="small-title">Social Profile</h6>
+
+                                        <ul class="social-link">
+                                          <li>
+    <a href="https://www.instagram.com/infocardzip/" target="_blank">
+      <i class="fab fa-instagram"></i>
+    </a>
+  </li>
+  <li>
+    <a href="https://www.tiktok.com/@infocardzip" target="_blank">
+      <i class="fab fa-tiktok"></i>
+    </a>
+  </li>
+
+  </ul>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="footer-widget">
+                                <h4 class="footer-widget-title">Features</h4>
+                                <div class="footer-widget-content">
+                                    <ul class="link-list">
+                                        <li><a href="#">Exchange Gift Cards Easily</a></li>
+                                        <li><a href="#">Get Paid in Naira or Crypto</a></li>
+                                        <li><a href="#">Fast & Secure Payments</a></li>
+                                        <li><a href="#">Trusted Platform</a></li>
+                                        <li><a href="contact.html">24/7 Customer Support</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="footer-widget">
+                                <h4 class="footer-widget-title">Guides</h4>
+                                <div class="footer-widget-content">
+                                    <ul class="link-list">
+                                        <li><a href="signup.html">Sign Up for an Account</a></li>
+                                        <li><a href="trade.html">Trade Your Gift Cards</a></li>
+                                        <li><a href="#">Choose Payout Method</a></li>
+                                        <li><a href="#">Get Paid Instantly</a></li>
+                                        <li><a href="#">Enjoy Secure Transactions</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="footer-widget">
+    <div class="footer-widget-content">
+      <div class="address-link-line">
+        <h5 class="title">Cardzip <br> Exchange Gift Cards • Get Paid Fast • Secure & Reliable</h5>
+      </div>
+    </div>
+  </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-main v1">
+                    <div class="container">
+                        <div class="footer-main-content">
+                            <h6 class="text">Copyright © 2025 all right reserved</h6>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-shap-1" data-background="assets/img/footer/v1/bg-shap-1.svg"></div>
+                <div class="shap-1" data-background="assets/img/footer/v1/shap-1.svg"></div>
+            </div>
+            <div class="back-to-top">
+                <a href="#">
+                    <i class="my-icon icon-arrow-up"></i>
+                </a>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- jQuery -->
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+
+    <!-- Bootstrap -->
+    <script src="assets/js/bootstrap.min.js"></script>
+
+    <!-- Anime JS -->
+    <script src="assets/js/plugins/anime.min.js"></script>
+
+    <!-- Swiper JS -->
+    <script src="assets/js/plugins/swiper-bundle.min.js"></script>
+
+    <!-- Venobox JS -->
+    <script src="assets/js/plugins/venobox.min.js"></script>
+
+    <!-- WOW JS -->
+    <script src="assets/js/plugins/wow.min.js"></script>
+
+    <!-- Index -->
+    <script src="assets/js/index.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        // Example: userId stored in localStorage after login
+        const userId = localStorage.getItem("userId");
+
+        const authLink = document.getElementById("authLink");           // Desktop
+        const authLinkMobile = document.getElementById("authLinkMobile"); // Mobile
+
+        if (userId) {
+          // If logged in -> show Logout
+          if (authLink) {
+            authLink.textContent = "Logout";
+            authLink.href = "#";
+            authLink.onclick = function () {
+              localStorage.removeItem("userId");
+              location.reload();
+            };
+          }
+
+          if (authLinkMobile) {
+            authLinkMobile.textContent = "Logout";
+            authLinkMobile.href = "#";
+            authLinkMobile.onclick = function () {
+              localStorage.removeItem("userId");
+              location.reload();
+            };
+          }
+        } else {
+          // If not logged in -> keep Sign Up
+          if (authLink) {
+            authLink.textContent = "Sign Up";
+            authLink.href = "signup.html";
+          }
+
+          if (authLinkMobile) {
+            authLinkMobile.textContent = "Sign Up";
+            authLinkMobile.href = "signup.html";
+          }
+        }
+      });
+    </script>
+
+
+
+    <script>
+      // Handle Sign Up Form
+      document.getElementById('registerForm').addEventListener('submit', async function (e) {
+        e.preventDefault();
+
+        const form = e.target;
+
+        const firstName = form.querySelector('[name="firstName"]').value.trim();
+        const lastName = form.querySelector('[name="lastName"]').value.trim();
+        const email = form.querySelector('[name="email"]').value.trim();
+        const password = form.querySelector('[name="password"]').value;
+        const confirmPassword = form.querySelector('[name="confirmPassword"]').value;
+
+        if (password !== confirmPassword) {
+          alert("Passwords do not match.");
+          return;
+        }
+
+        const data = {
+          name: `${firstName} ${lastName}`,
+          email: email,
+          password: password,
+          accountNumber: form.querySelector('[name="accountNumber"]').value.trim(),
+          accountName: form.querySelector('[name="accountName"]').value.trim(),
+          bankName: form.querySelector('[name="bankName"]').value.trim(),
+          referrer: form.querySelector('[name="referrer"]').value.trim() || null,
+        };
+
+        try {
+          const response = await fetch('https://trader-sr5j-0k7o.onrender.com/api/users/signup', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(data)
+          });
+
+          const result = await response.json();
+
+          if (response.ok) {
+            // ✅ Save token and user ID to localStorage
+            localStorage.setItem('userToken', result.token);
+            localStorage.setItem('userId', result.user.id);
+
+            alert("Registration successful!");
+            window.location.href = "index.html";
+          } else {
+            alert(result.message || "Registration failed");
+          }
+        } catch (err) {
+          console.error("Error:", err);
+          alert("An error occurred. Please try again.");
+        }
+      });
+
+      // 🔒 Password toggle functionality
+      function setupPasswordToggle(toggleId, inputId) {
+        const toggleBtn = document.getElementById(toggleId);
+        const input = document.getElementById(inputId);
+
+        toggleBtn.addEventListener('click', () => {
+          const type = input.getAttribute('type') === 'password' ? 'text' : 'password';
+          input.setAttribute('type', type);
+
+          // Swap icon
+          const icon = toggleBtn.querySelector('i');
+          icon.classList.toggle('fa-eye');
+          icon.classList.toggle('fa-eye-slash');
+        });
+      }
+
+      // Apply to both password fields
+      setupPasswordToggle('togglePassword', 'password');
+      setupPasswordToggle('toggleConfirmPassword', 'confirmPassword');
+    </script>
+
+
+
+</body>
+
+</html>

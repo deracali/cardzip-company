@@ -1,0 +1,2145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="keywords" content="Cardzip HTML5 Template">
+    <meta name="description" content="Cardzip HTML5 Template">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title>Cardzip - Secure Gift Card Trading & Instant Payouts</title>
+
+
+    <link rel="icon" type="image/png" href="assets/img/logo/cardzip-logo.png">
+      <link rel="apple-touch-icon" sizes="180x180" href="assets/img/logo/cardzip-logo.png">
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Icon -->
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Bootstrap CSS -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+     <!-- Bootstrap Icons -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+    <!-- Animate Css -->
+    <link rel="stylesheet" href="assets/css/plugins/animate.min.css">
+
+    <!-- Swiper Css -->
+    <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css">
+
+    <!-- Venobox Css -->
+    <link rel="stylesheet" href="assets/css/plugins/venobox.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Style -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Responsive -->
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+</head>
+<style>
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.mobile-menu-bar {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 80%;
+  height: 100%;
+  background: #fff;
+  box-shadow: -2px 0 8px rgba(0,0,0,0.15);
+  transition: right 0.3s ease;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.mobile-menu-bar.active {
+  right: 0;
+}
+
+.close-mobile {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+.mobile-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mobile-nav li {
+  border-top: 1px solid #e5e5e5;
+}
+
+.mobile-nav li:last-child {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.mobile-nav a {
+  display: block;
+  padding: 15px 0;
+  color: #333;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.mobile-nav a:hover {
+  color: #007bff; /* or your theme color */
+}
+.body-bg-2 {
+  padding-top: 100px; /* adjust as needed */
+  margin-top: 50px;   /* optional, depending on design */
+}
+.footer-section.v2 {
+  margin-top: 100px;  /* 100px top + bottom, 0 left + right */
+}
+.invoices-card-big {
+  margin-top: 50px !important; /* adjust as needed */
+}
+.invoices-card-big {
+  display: flex;
+  gap: 20px;
+}
+
+.invoices-img img {
+  max-width: 300px; /* adjust size */
+  border-radius: 12px;
+}
+
+.features-accordion button {
+  display: flex;
+  justify-content: space-between; /* text left, icon right */
+  align-items: center;
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  background: none;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.features-accordion .expand-icon {
+  transition: transform 0.3s ease;
+}
+
+.features-accordion button[aria-expanded="true"] .expand-icon {
+  transform: rotate(180deg); /* flip arrow when open */
+}
+.features-accordion button[aria-expanded="true"] i.fa-solid {
+  color: #79f4e4;
+}
+.features-accordion button::after {
+  display: none !important;
+  content: none !important;
+}
+/* Accordion base styling */
+.features-accordion {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.features-accordion li {
+  border-bottom: 1px solid #eee;
+}
+
+.features-accordion button span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  text-align: left;
+}
+
+.features-accordion .box-content {
+  padding: 0 1rem 1rem 2.5rem;
+}
+
+.features-accordion p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Medium screens */
+@media (max-width: 992px) {
+  .features-accordion button {
+    font-size: 0.95rem;
+    padding: 10px 14px;
+  }
+
+  .features-accordion .box-content {
+    padding-left: 2rem;
+  }
+
+  .features-accordion p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Small screens */
+@media (max-width: 576px) {
+  .features-accordion button {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+    flex-wrap: wrap; /* allow text to wrap neatly */
+  }
+
+  .features-accordion button span {
+    flex-wrap: wrap;
+    font-size: 0.9rem;
+  }
+
+  .features-accordion i {
+    font-size: 0.9rem; /* icons shrink with text */
+  }
+
+  .features-accordion .box-content {
+    padding-left: 1.5rem;
+  }
+
+  .features-accordion p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+}
+
+.read-more.v1 {
+  position: relative;
+  display: inline-block;
+  width: 50px;           /* circle width */
+  height: 50px;          /* circle height */
+  border-radius: 50%;
+  background: #000;      /* black circle */
+  text-align: center;    /* center inline content horizontally */
+}
+
+.read-more.v1 i {
+  position: absolute;    /* absolute inside parent */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* perfectly center */
+  color: #fff;
+  font-size: 20px;
+  line-height: 1;
+}
+/* base hidden state */
+.scroll-fade {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.9s cubic-bezier(0.25, 1, 0.5, 1); /* smooth easing */
+}
+
+/* visible state */
+.scroll-fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.row-padding {
+  padding-top: 2rem;   /* mobile */
+}
+
+@media (min-width: 768px) {
+  .row-padding {
+    padding-top: 6rem; /* tablets & up */
+  }
+}
+
+@media (min-width: 1200px) {
+  .row-padding {
+    padding-top: 7rem; /* desktops */
+  }
+}
+.status-circle {
+   width: 110px;
+   height: 110px;
+   border-radius: 50%;
+   margin: 0 auto;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-size: 48px;
+   color: #fff;
+ }
+ .status-circle.success { background: #28a745; animation: pulse 1.5s infinite; }
+ .status-circle.failed { background: #dc3545; animation: shake 0.8s; }
+ .status-circle.pending { background: #ffc107; color: #000; }
+
+ /* Animations */
+ @keyframes spin { 100% { transform: rotate(360deg); } }
+ @keyframes pulse {
+   0%,100% { box-shadow: 0 0 10px #28a745; }
+   50% { box-shadow: 0 0 25px #28a745; }
+ }
+ @keyframes shake {
+   0%,100% { transform: translateX(0); }
+   20%,60% { transform: translateX(-8px); }
+   40%,80% { transform: translateX(8px); }
+ }
+ .spin { animation: spin 1.5s linear infinite; }
+</style>
+<body>
+
+    <div id="main-wrapper">
+        <header>
+            <!-- Manu Bar Start -->
+            <div class="menu-bar v2">
+                <div class="container">
+                    <div class="menu-content">
+                        <div class="menu-logo">
+                            <a href="index.html"><img src="assets/img/logo/cardzip-logo.png" alt="logo"></a>
+                        </div>
+                        <nav class="main-menu">
+                            <ul>
+                                <li class="active">
+                                    <a href="index.html">Home</a>
+                                </li>
+                                <li><a href="contact.html">Contact</a></li>
+                                <li><a href="profile.html">Profile</a></li>
+                                  <li><a href="trade.html">Trade</a></li>
+                                <li><a href="signup.html" id="authLink">Sign Up</a></li>
+                            </ul>
+                        </nav>
+                        <div class="menu-right">
+                            <ul class="right-menur-btns">
+                                <li>
+                                    <a href="trade.html" class="link-anime v5 round-border-sm">Get started <i class="fa-solid fa-arrow-right"></i></a>
+                                </li>
+                                <li class="d-lg-none">
+                                    <button class="mobile-btns"><i class="fas fa-bars"></i></button>
+                                </li>
+                            </ul>
+                            <div class="mobile-menu-bar">
+    <div class="mobile-content">
+      <button class="close-mobile"><i class="fa-solid fa-xmark"></i></button>
+      <ul class="mobile-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contact.html">Contact</a></li>
+          <li><a href="profile.html">Profile</a></li>
+            <li><a href="trade.html">Trade</a></li>
+          <li><a href="signup.html" id="authLinkMobile">Sign Up</a></li>
+      </ul>
+      <ul class="social-link">
+        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+      </ul>
+    </div>
+  </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Manu Bar End -->
+        </header>
+        <main class="bg-color-1">
+            <section class="" id="banner" data-background="assets/img/bg-shap/v1/01.png">
+
+                <!-- Pament Get Card Start -->
+                <div class="pamentget-card v1 pt-sm-50 pb-md-50 pt-lg-85 pb-lg-85 pb-130">
+                    <div class="container">
+                        <div class="row row-padding">
+                          <div class="col-lg-6">
+  <div class="pament-card-img">
+    <img src="assets/img/paymenys/v2/visa_card.png" alt="visa_card">
+  </div>
+</div>
+
+
+
+
+<div class="col-lg-6">
+  <div class="pay-catch-card">
+    <div class="pay-catch-header">
+      <h5 class="title">Cardzip</h5>
+      <p class="para">Cardzip infocard@gmail.com</p>
+    </div>
+
+    <div class="pay-catch-body">
+      <ul class="nav pay-catch-btns">
+        <li>
+          <button class="active" id="bank-transfer-tab" data-bs-toggle="tab"
+            data-bs-target="#bank-transfer-tab-pane">Naira</button>
+        </li>
+        <li>
+          <button id="gift-card-tab" data-bs-toggle="tab"
+            data-bs-target="#gift-card-tab-pane">Crypto</button>
+        </li>
+      </ul>
+
+      <div class="tab-content" id="myTabContent">
+
+        <!-- Bank Transfer -->
+        <div class="tab-pane fade show active" id="bank-transfer-tab-pane" aria-labelledby="bank-transfer-tab"
+          tabindex="0">
+          <form id="bankForm" action="#">
+            <ul class="items-cards">
+
+              <!-- Card Name -->
+              <li class="small-card">
+                <div class="icon-tag"><i class="my-icon icon-cradit-card">  <div class="tag v2">card name</div></i></div>
+                <p class="para">Card Name</p>
+                <select id="bankCardName" class="form-control mt-2"></select>
+                <small class="text-muted">Choose the name of the card you are using</small>
+              </li>
+
+              <!-- Card Type -->
+              <li class="small-card">
+                <div class="icon-tag"><i class="my-icon icon-credit-card"></i>  <div class="tag v1">type</div></div>
+                <p class="para">Card Type</p>
+                <select id="bankCardType" class="form-control mt-2"></select>
+                <small class="text-muted">Pick the type (depends on card)</small>
+              </li>
+
+              <!-- Card Number -->
+              <li class="small-card">
+    <div class="icon-tag"><i class="my-icon icon-bank"></i></div>
+    <p class="para">Card Numbers</p>
+
+    <div id="cardNumbersWrapper">
+      <!-- initial row -->
+      <div class="input-group card-number-row mt-2">
+        <input type="text" name="cardNumbers[]" class="form-control" placeholder="Enter card number">
+        <button type="button" class="btn btn-outline-danger remove-card-number" aria-label="Remove">
+          &times;
+        </button>
+      </div>
+    </div>
+
+    <button type="button" id="addCardNumberBtn" class="btn btn-sm btn-outline-primary mt-2">
+      + Add Another
+    </button>
+
+    <small class="text-muted d-block mt-1">You can add multiple card numbers</small>
+  </li>
+
+
+              <!-- Amount -->
+              <li class="small-card">
+                <div class="icon-tag"><i class="my-icon icon-money"></i></div>
+                <p class="para">Enter Amount</p>
+                <input id="bankAmount" type="number" class="form-control mt-2" placeholder="Enter amount">
+                <small class="text-muted">Specify the amount you want to pay</small>
+              </li>
+
+              <!-- Description -->
+              <li class="small-card">
+                <div class="icon-tag"><i class="my-icon icon-user"></i></div>
+                <p class="para">User Description</p>
+                <input id="bankDescription" type="text" class="form-control mt-2" placeholder="Enter description">
+                <small class="text-muted">Brief note about the payment</small>
+              </li>
+
+              <!-- Phone -->
+              <li class="small-card">
+                <div class="icon-tag"><i class="my-icon icon-phone"></i></div>
+                <p class="para">Phone Number</p>
+                <input id="bankPhone" type="tel" class="form-control mt-2" placeholder="Enter phone number">
+                <small class="text-muted">Enter your active phone number</small>
+              </li>
+
+              <li class="big-card" style="cursor: pointer;" onclick="document.getElementById('rateFileBank').click()">
+    <div class="content-uplode">
+      <div class="text-content">
+        <h6 class="small-title">Rate</h6>
+        <h4 class="main-title"></h4>
+        <div class="icon-text"><i class="my-icon icon-info"></i>
+          <p class="text">Best available rate</p>
+        </div>
+      </div>
+      <div class="uplode-fild">
+        <p class="uplode-title">Click to upload proof</p>
+         <p class="text-muted" style="font-size: 12px;">(You can upload multiple images)</p>
+        <i class="my-icon icon-drag-flige"></i>
+        <!-- allow multiple -->
+        <input type="file" id="rateFileBank" accept="image/*" multiple style="display: none;">
+      </div>
+    </div>
+  </li>
+
+  <!-- Multiple Previews -->
+  <div id="bankProofPreviewContainer" class="mt-3"
+       style="display: flex; flex-wrap: wrap; gap: 10px;"></div>
+
+            </ul>
+
+            <!-- Pay Button -->
+            <button id="bankSubmitBtn" class="pay-btn" type="button">
+    <i class="my-icon icon-pay-mony"></i> Trade
+  </button>
+
+          </form>
+        </div>
+
+        <!-- Gift Card -->
+        <div class="tab-pane fade" id="gift-card-tab-pane" aria-labelledby="gift-card-tab" tabindex="0">
+          <form id="giftForm" action="#">
+            <ul class="items-cards">
+
+              <!-- Card Name -->
+              <li class="small-card">
+                <div class="icon-tag"><i class="my-icon icon-cradit-card"></i>  <div class="tag v2">card name</div></div>
+                <p class="para">Card Name</p>
+                <select id="giftCardName" class="form-control mt-2"></select>
+                <small class="text-muted">Choose the gift card brand</small>
+              </li>
+
+              <!-- Card Type -->
+              <li class="small-card">
+                <div class="icon-tag">
+                  <i class="my-icon icon-credit-card"></i>
+                  <div class="tag v1">type</div>
+                </div>
+                <p class="para">Card Type</p>
+                <select id="giftCardType" class="form-control mt-2"></select>
+                <small class="text-muted">Pick whether it’s physical or e-gift</small>
+              </li>
+
+              <!-- Card Number -->
+              <li class="small-card">
+
+    <p class="para">Card Numbers</p>
+
+    <div id="giftCardNumbersWrapper">
+      <!-- initial row -->
+      <div class="input-group mt-2 gift-card-row">
+        <input type="text" name="giftCardNumbers[]" class="form-control" placeholder="Enter gift card number/code">
+        <button type="button" class="btn btn-outline-danger removeGiftCard" aria-label="Remove gift card">&times;</button>
+      </div>
+    </div>
+
+    <button type="button" id="addGiftCardBtn" class="btn btn-sm btn-outline-primary mt-2">
+      + Add Another
+    </button>
+
+    <small class="text-muted d-block mt-1">You can add or remove multiple gift card codes</small>
+  </li>
+
+
+              <!-- Wallet Address -->
+              <li class="small-card">
+                <div class="icon-tag"><i class="my-icon icon-wallet"></i><div class="tag v3">Crypto</div></div>
+                <p class="para">Wallet Address</p>
+                <input id="walletAddress" type="text" class="form-control mt-2" placeholder="Enter wallet address">
+                <small class="text-muted">Paste the crypto wallet address for payout</small>
+              </li>
+
+              <!-- Amount -->
+              <li class="small-card">
+                <div class="icon-tag"><i class="my-icon icon-money"></i></div>
+                <p class="para">Enter Amount</p>
+                <input id="giftAmount" type="number" class="form-control mt-2" placeholder="Enter amount">
+                <small class="text-muted">Specify the card value in USD</small>
+              </li>
+
+              <!-- Description -->
+              <li class="small-card">
+                <div class="icon-tag"><i class="my-icon icon-user"></i></div>
+                <p class="para">User Description</p>
+                <input id="giftDescription" type="text" class="form-control mt-2" placeholder="Enter description">
+                <small class="text-muted">Brief note about the gift card</small>
+              </li>
+
+              <!-- Phone -->
+              <li class="small-card">
+                <div class="icon-tag"><i class="my-icon icon-phone"></i></div>
+                <p class="para">Phone Number</p>
+                <input id="giftPhone" type="tel" class="form-control mt-2" placeholder="Enter phone number">
+                <small class="text-muted">Enter your active phone number</small>
+              </li>
+
+
+              <!-- Upload Gift Card -->
+              <li class="big-card" style="cursor: pointer;" onclick="document.getElementById('rateFileCard').click()">
+              <div class="content-uplode">
+                <div class="text-content">
+                  <h6 class="small-title">Rate</h6>
+                  <h4 class="main-title"></h4>
+                  <div class="icon-text"><i class="my-icon icon-info"></i>
+                    <p class="text">Applies to gift card payments</p>
+                  </div>
+                </div>
+                <div class="uplode-fild">
+                  <p class="uplode-title">Click to upload gift card image</p>
+                  <p class="text-muted" style="font-size: 12px;">(You can upload more than one image)</p>
+                  <i class="my-icon icon-drag-flige"></i>
+                  <input type="file" id="rateFileCard" accept="image/*" multiple style="display: none;">
+                </div>
+              </div>
+            </li>
+
+            <!-- Multiple Previews -->
+            <div id="giftCardPreviewContainer" class="mt-3"
+                 style="display: flex; flex-wrap: wrap; gap: 10px;"></div>
+
+
+            </ul>
+
+            <!-- Trade Button -->
+            <button id="giftSubmitBtn" class="pay-btn" type="button">
+    <i class="my-icon icon-exchange"></i> Trade
+  </button>
+
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Status Modals -->
+<!-- Payment Modal -->
+<div class="modal fade" id="statusModalPay" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-center p-4">
+      <div class="modal-body">
+        <!-- Status Circle -->
+        <div id="statusCirclePay" class="status-circle pending">
+          <i class="bi bi-clock spin"></i>
+        </div>
+        <!-- Status Text -->
+        <h5 id="statusTextPay" class="mt-3">Payment Pending...</h5>
+        <!-- Feedback -->
+        <p id="statusFeedbackPay" class="company-feedback mt-2 text-muted">
+          Thank you for using Cardzip. Your bank transfer is being processed.
+        </p>
+      </div>
+      <div class="modal-footer justify-content-center">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Trade Modal -->
+<div class="modal fade" id="statusModalTrade" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-center p-4">
+      <div class="modal-body">
+        <!-- Status Circle -->
+        <div id="statusCircleTrade" class="status-circle pending">
+          <i class="bi bi-clock spin"></i>
+        </div>
+        <!-- Status Text -->
+        <h5 id="statusTextTrade" class="mt-3">Trade Pending...</h5>
+        <!-- Feedback -->
+        <p id="statusFeedbackTrade" class="company-feedback mt-2 text-muted">
+          Thank you for trading your gift card with Cardzip. We are verifying your trade.
+        </p>
+      </div>
+      <div class="modal-footer justify-content-center">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+                        </div>
+                    </div>
+                </div>
+                <!-- Pament Get Card End -->
+            </section>
+
+
+
+            <!-- Discover End -->
+            <section class="body-bg-3 pb-5" data-background="assets/img/bg-shap/v1/03.png">
+
+                <!-- Library Start -->
+                <div class="library v1">
+                    <div class="container">
+
+                        <div class="row">
+                            <div class="col-lg-7 scroll-fade animate__fadeInUp" data-wow-offset="100" data-wow-delay="0.1s"
+                                data-wow-duration="0.8s">
+                                <div class="library-card v1">
+                                  <div class="library-card-header">
+    <h2 class="talk-title font-v4">WANNA TALK?</h2>
+    <a href="#" class="read-more v1">
+  <i class="fa-solid fa-comments"></i>
+</a>
+
+  </div>
+
+
+  <p class="talk-para">
+Need Help? Contact Our Support Team for Quick Assistance
+</p>
+
+                                    <div class="bg-shap-img" data-background="assets/img/library/v1/bg-left.png"></div>
+                                </div>
+                            </div>
+                            <div class="col-lg-5 scroll-fade animate__fadeInUp" data-wow-offset="100" data-wow-delay="0.2s"
+                                data-wow-duration="0.8s">
+                                <div class="library-card v2">
+                                  <div class="library-card-header">
+    <div class="tag">GUIDES</div>
+</div>
+<h3 class="guides-title font-v4">
+    MAXIMIZING YOUR EARNINGS THROUGH GIFT CARD EXCHANGE
+</h3>
+
+                                    <div class="bg-shap-img" data-background="assets/img/library/v1/bg-right.png"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Library End -->
+
+            </section>
+        </main>
+        <footer>
+            <div class="footer-section v1 pt-sm-50 pb-sm-50 pt-130 pb-130 pt-md-70 pb-md-70 pt-lg-100 pb-lg-100">
+
+                <div class="info-footer">
+                    <div class="container">
+                        <div class="info-footer-content">
+                            <div class="footer-widget">
+                                <div class="footer-widget-content">
+                                    <div class="footer-logo">
+                                        <a href="index.html"><img src="assets/img/logo/cardzip-logo-white.png" alt="Logo"></a>
+                                    </div>
+                                    <div class="social-profile">
+                                        <h6 class="small-title">Social Profile</h6>
+
+                                        <ul class="social-link">
+                                          <li>
+    <a href="https://www.instagram.com/infocardzip/" target="_blank">
+      <i class="fab fa-instagram"></i>
+    </a>
+  </li>
+  <li>
+    <a href="https://www.tiktok.com/@infocardzip" target="_blank">
+      <i class="fab fa-tiktok"></i>
+    </a>
+  </li>
+
+  </ul>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="footer-widget">
+                                <h4 class="footer-widget-title">Features</h4>
+                                <div class="footer-widget-content">
+                                    <ul class="link-list">
+                                        <li><a href="#">Exchange Gift Cards Easily</a></li>
+                                        <li><a href="#">Get Paid in Naira or Crypto</a></li>
+                                        <li><a href="#">Fast & Secure Payments</a></li>
+                                        <li><a href="#">Trusted Platform</a></li>
+                                        <li><a href="contact.html">24/7 Customer Support</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="footer-widget">
+                                <h4 class="footer-widget-title">Guides</h4>
+                                <div class="footer-widget-content">
+                                    <ul class="link-list">
+                                        <li><a href="signup.html">Sign Up for an Account</a></li>
+                                        <li><a href="trade.html">Trade Your Gift Cards</a></li>
+                                        <li><a href="#">Choose Payout Method</a></li>
+                                        <li><a href="#">Get Paid Instantly</a></li>
+                                        <li><a href="#">Enjoy Secure Transactions</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="footer-widget">
+    <div class="footer-widget-content">
+      <div class="address-link-line">
+        <h5 class="title">Cardzip <br> Exchange Gift Cards • Get Paid Fast • Secure & Reliable</h5>
+      </div>
+    </div>
+  </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-main v1">
+                    <div class="container">
+                        <div class="footer-main-content">
+                            <h6 class="text">Copyright © 2025 all right reserved</h6>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-shap-1" data-background="assets/img/footer/v1/bg-shap-1.svg"></div>
+                <div class="shap-1" data-background="assets/img/footer/v1/shap-1.svg"></div>
+            </div>
+            <div class="back-to-top">
+                <a href="#">
+                    <i class="my-icon icon-arrow-up"></i>
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- jQuery -->
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+
+    <!-- Bootstrap -->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        // Example: userId stored in localStorage after login
+        const userId = localStorage.getItem("userId");
+
+        const authLink = document.getElementById("authLink");           // Desktop
+        const authLinkMobile = document.getElementById("authLinkMobile"); // Mobile
+
+        if (userId) {
+          // If logged in -> show Logout
+          if (authLink) {
+            authLink.textContent = "Logout";
+            authLink.href = "#";
+            authLink.onclick = function () {
+              localStorage.removeItem("userId");
+              location.reload();
+            };
+          }
+
+          if (authLinkMobile) {
+            authLinkMobile.textContent = "Logout";
+            authLinkMobile.href = "#";
+            authLinkMobile.onclick = function () {
+              localStorage.removeItem("userId");
+              location.reload();
+            };
+          }
+        } else {
+          // If not logged in -> keep Sign Up
+          if (authLink) {
+            authLink.textContent = "Sign Up";
+            authLink.href = "signup.html";
+          }
+
+          if (authLinkMobile) {
+            authLinkMobile.textContent = "Sign Up";
+            authLinkMobile.href = "signup.html";
+          }
+        }
+      });
+    </script>
+
+    <!-- Anime JS -->
+    <script src="assets/js/plugins/anime.min.js"></script>
+    <!-- WOW.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script>
+      new WOW().init();
+    </script>
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const observer = new IntersectionObserver(
+        entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show");
+              observer.unobserve(entry.target); // animate once
+            }
+          });
+        },
+        { threshold: 0.2 } // triggers when 20% visible
+      );
+
+      document.querySelectorAll(".scroll-fade").forEach(el => observer.observe(el));
+    });
+    </script>
+
+    <!-- Swiper JS -->
+    <script src="assets/js/plugins/swiper-bundle.min.js"></script>
+
+    <!-- Venobox JS -->
+    <script src="assets/js/plugins/venobox.min.js"></script>
+
+    <script>
+    const wrapper = document.getElementById('cardNumbersWrapper');
+    const addBtn  = document.getElementById('addCardNumberBtn');
+
+    function makeRow(value = "") {
+      const row = document.createElement('div');
+      row.className = 'input-group card-number-row mt-2';
+      row.innerHTML = `
+        <input type="text" name="cardNumbers[]" class="form-control" placeholder="Enter card number" value="${value}">
+        <button type="button" class="btn btn-outline-danger remove-card-number" aria-label="Remove">&times;</button>
+      `;
+      return row;
+    }
+
+    // Add new input row
+    addBtn.addEventListener('click', () => {
+      wrapper.appendChild(makeRow());
+    });
+
+    // Remove specific row (event delegation)
+    wrapper.addEventListener('click', (e) => {
+      const removeBtn = e.target.closest('.remove-card-number');
+      if (!removeBtn) return;
+
+      const rows = wrapper.querySelectorAll('.card-number-row');
+      const row  = removeBtn.closest('.card-number-row');
+
+      if (rows.length > 1) {
+        row.remove();
+      } else {
+        // keep at least one input present
+        row.querySelector('input').value = '';
+      }
+    });
+  </script>
+
+
+
+  <script>
+  const giftWrapper = document.getElementById("giftCardNumbersWrapper");
+  const giftAddBtn  = document.getElementById("addGiftCardBtn");
+
+  function createGiftCardRow(value = "") {
+    const row = document.createElement("div");
+    row.className = "input-group mt-2 gift-card-row";
+    row.innerHTML = `
+      <input type="text" name="giftCardNumbers[]" class="form-control" placeholder="Enter gift card number/code" value="${value}">
+      <button type="button" class="btn btn-outline-danger removeGiftCard" aria-label="Remove gift card">&times;</button>
+    `;
+    return row;
+  }
+
+  // Add new input
+  giftAddBtn.addEventListener("click", () => {
+    giftWrapper.appendChild(createGiftCardRow());
+  });
+
+  // Remove input (event delegation)
+  giftWrapper.addEventListener("click", (e) => {
+    const btn = e.target.closest(".removeGiftCard");
+    if (!btn) return;
+
+    const row = btn.closest(".gift-card-row");
+    row.remove();
+
+    // Always keep at least one input
+    if (giftWrapper.querySelectorAll(".gift-card-row").length === 0) {
+      giftWrapper.appendChild(createGiftCardRow());
+    }
+  });
+</script>
+
+
+
+
+<script>
+  const fileInput = document.getElementById("rateFileBank");
+  const previewContainer = document.getElementById("bankProofPreviewContainer");
+
+  // ✅ Global array that doBankSubmit can read
+  window.selectedFiles = [];
+  const uploadedSignatures = new Set();
+
+  fileInput.addEventListener("change", function () {
+    Array.from(this.files).forEach((file) => {
+      const signature = `${file.name}_${file.size}_${file.lastModified}`;
+      if (uploadedSignatures.has(signature)) {
+        alert("You already uploaded this image.");
+        return;
+      }
+
+      uploadedSignatures.add(signature);
+      selectedFiles.push(file);   // ✅ keep track for doBankSubmit
+
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const wrapper = document.createElement("div");
+        wrapper.style.position = "relative";
+        wrapper.style.display = "inline-block";
+
+        const img = document.createElement("img");
+        img.src = e.target.result;
+        img.alt = "Bank Proof Preview";
+        img.style.maxWidth = "150px";
+        img.style.maxHeight = "150px";
+        img.style.border = "1px solid #ddd";
+        img.style.padding = "5px";
+        img.style.borderRadius = "8px";
+        img.style.objectFit = "cover";
+
+        const removeBtn = document.createElement("button");
+        removeBtn.textContent = "×";
+        Object.assign(removeBtn.style, {
+          position: "absolute",
+          top: "2px",
+          right: "2px",
+          background: "red",
+          color: "white",
+          border: "none",
+          borderRadius: "50%",
+          cursor: "pointer",
+          width: "24px",
+          height: "24px",
+          fontSize: "16px",
+          lineHeight: "18px",
+        });
+
+        removeBtn.onclick = () => {
+          wrapper.remove();
+          uploadedSignatures.delete(signature);
+          // ✅ also remove from selectedFiles
+          selectedFiles = selectedFiles.filter(f =>
+            !(f.name === file.name && f.size === file.size && f.lastModified === file.lastModified)
+          );
+        };
+
+        wrapper.appendChild(img);
+        wrapper.appendChild(removeBtn);
+        previewContainer.appendChild(wrapper);
+      };
+      reader.readAsDataURL(file);
+    });
+
+    this.value = ""; // allow re-select
+  });
+</script>
+
+
+<script>
+  const giftFileInput = document.getElementById("rateFileCard");
+  const giftPreviewContainer = document.getElementById("giftCardPreviewContainer");
+  const giftUploadedSignatures = new Set();
+
+  // ➡️ Make this global so doGiftSubmit can read it
+  window.giftSelectedFiles = [];
+
+  giftFileInput.addEventListener("change", function () {
+    Array.from(this.files).forEach((file) => {
+      const signature = `${file.name}_${file.size}_${file.lastModified}`;
+      if (giftUploadedSignatures.has(signature)) {
+        alert("You already uploaded this image.");
+        return;
+      }
+
+      giftUploadedSignatures.add(signature);
+      giftSelectedFiles.push(file); // ✅ track file for submission
+
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const wrapper = document.createElement("div");
+        wrapper.style.position = "relative";
+        wrapper.style.display = "inline-block";
+
+        const img = document.createElement("img");
+        img.src = e.target.result;
+        img.alt = "Gift Card Preview";
+        img.style.maxWidth = "150px";
+        img.style.maxHeight = "150px";
+        img.style.border = "1px solid #ddd";
+        img.style.padding = "5px";
+        img.style.borderRadius = "8px";
+        img.style.objectFit = "cover";
+
+        const removeBtn = document.createElement("button");
+        removeBtn.textContent = "×";
+        Object.assign(removeBtn.style, {
+          position: "absolute",
+          top: "2px",
+          right: "2px",
+          background: "red",
+          color: "white",
+          border: "none",
+          borderRadius: "50%",
+          cursor: "pointer",
+          width: "24px",
+          height: "24px",
+          fontSize: "16px",
+          lineHeight: "18px",
+        });
+
+        // remove preview & file reference
+        removeBtn.onclick = () => {
+          wrapper.remove();
+          giftUploadedSignatures.delete(signature);
+          giftSelectedFiles = giftSelectedFiles.filter(
+            f => !(f.name === file.name &&
+                   f.size === file.size &&
+                   f.lastModified === file.lastModified)
+          );
+        };
+
+        wrapper.appendChild(img);
+        wrapper.appendChild(removeBtn);
+        giftPreviewContainer.appendChild(wrapper);
+      };
+      reader.readAsDataURL(file);
+    });
+
+    // Allow re-selecting the same file name later
+    this.value = "";
+  });
+</script>
+
+
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const userId = localStorage.getItem("userId");
+
+        // Grab both links
+        const desktopLink = document.getElementById("authLinkDesktop");
+        const mobileLink = document.getElementById("authLinkMobile");
+
+        function setAuthLink(link) {
+          if (!link) return; // in case one doesn't exist
+          if (userId) {
+            link.textContent = "Logout";
+            link.href = "#";
+            link.addEventListener("click", function (e) {
+              e.preventDefault();
+              localStorage.removeItem("userId");
+              localStorage.removeItem("token");
+              window.location.href = "index.html";
+            });
+          } else {
+            link.textContent = "Sign Up";
+            link.href = "signup.html";
+          }
+        }
+
+        // Apply for both desktop + mobile
+        setAuthLink(desktopLink);
+        setAuthLink(mobileLink);
+      });
+    </script>
+
+
+    <!-- WOW JS -->
+    <script src="assets/js/plugins/wow.min.js"></script>
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const bankBtn = document.getElementById("bank-transfer-tab");
+       const cardBtn = document.getElementById("gift-card-tab");
+
+      bankBtn.addEventListener("click", function (e) {
+        if (bankBtn.classList.contains("active")) {
+          e.preventDefault();
+          cardBtn.click();
+        }
+      });
+
+      cardBtn.addEventListener("click", function (e) {
+        if (cardBtn.classList.contains("active")) {
+          e.preventDefault();
+          bankBtn.click();
+        }
+      });
+    });
+    </script>
+
+    <!-- Index -->
+    <script src="assets/js/index.js"></script>
+
+
+
+    <script>
+      function resetForms() {
+        // Reset both forms completely
+        const bankForm = document.getElementById('bankForm');
+        const giftForm = document.getElementById('giftForm');
+
+        if (bankForm) bankForm.reset();
+        if (giftForm) giftForm.reset();
+
+        // Clear rate text (all .main-title under each form)
+        document.querySelectorAll('#bankForm .main-title, #giftForm .main-title').forEach(el => {
+          el.textContent = '';
+        });
+
+        // Clear previews
+        const bankPreview = document.getElementById('bankProofPreviewContainer');
+        if (bankPreview) bankPreview.innerHTML = '';
+
+        const giftPreview = document.getElementById('giftCardPreviewContainer');
+        if (giftPreview) giftPreview.innerHTML = '';
+
+        // Reset card number wrappers
+        const cardWrapper = document.getElementById('cardNumbersWrapper');
+        if (cardWrapper) {
+          cardWrapper.innerHTML = `
+            <div class="input-group card-number-row mt-2">
+              <input type="text" name="cardNumbers[]" class="form-control" placeholder="Enter card number">
+              <button type="button" class="btn btn-outline-danger remove-card-number" aria-label="Remove">&times;</button>
+            </div>
+          `;
+        }
+
+        const giftWrapper = document.getElementById('giftCardNumbersWrapper');
+        if (giftWrapper) {
+          giftWrapper.innerHTML = `
+            <div class="input-group mt-2 gift-card-row">
+              <input type="text" name="giftCardNumbers[]" class="form-control" placeholder="Enter gift card number/code">
+              <button type="button" class="btn btn-outline-danger removeGiftCard" aria-label="Remove gift card">&times;</button>
+            </div>
+          `;
+        }
+      }
+
+      // Run reset when modals close
+      document.getElementById('statusModalPay').addEventListener('hidden.bs.modal', resetForms);
+      document.getElementById('statusModalTrade').addEventListener('hidden.bs.modal', resetForms);
+    </script>
+
+
+
+
+    <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const mobileBtn = document.querySelector(".mobile-btns");
+    const mobileMenu = document.querySelector(".mobile-menu-bar");
+    const closeBtn = document.querySelector(".close-mobile");
+
+    mobileBtn.addEventListener("click", function () {
+      mobileMenu.classList.add("active");
+    });
+
+    closeBtn.addEventListener("click", function () {
+      mobileMenu.classList.remove("active");
+    });
+  });
+</script>
+
+
+<script>
+document.querySelectorAll('#accordionFeatures > li > button').forEach(btn => {
+  btn.addEventListener('click', e => {
+    const targetSel = btn.getAttribute('data-bs-target');
+    const panel = document.querySelector(targetSel);
+    const isOpen = panel.classList.contains('show');
+
+    // close all
+    document.querySelectorAll('#accordionFeatures .collapse.show').forEach(el => el.classList.remove('show'));
+    document.querySelectorAll('#accordionFeatures > li > button').forEach(b => b.setAttribute('aria-expanded','false'));
+
+    // open this one if it was closed
+    if (!isOpen) {
+      panel.classList.add('show');
+      btn.setAttribute('aria-expanded','true');
+    }
+  });
+});
+</script>
+
+
+
+
+
+
+<script>
+/* ======= state ======= */
+let cardRates = [];
+let cryptoRates = [];
+let userData = null;
+let isSubmittingBank = false;
+let isSubmittingGift = false;
+
+/* ======= helpers ======= */
+function toArrayMaybe(payload) {
+  if (!payload) return [];
+  if (Array.isArray(payload)) return payload;
+  if (typeof payload === 'object') {
+    if (Array.isArray(payload.data)) return payload.data;
+    if (Array.isArray(payload.cards)) return payload.cards;
+    if (Array.isArray(payload.result)) return payload.result;
+    if (Array.isArray(payload.items)) return payload.items;
+  }
+  return [];
+}
+
+
+function parseMin(v) {
+  if (v == null) return 0;
+  const s = String(v);
+  const m = s.match(/[\d.]+/);
+  return m ? Number(m[0]) : 0;
+}
+
+/* ======= initial data ======= */
+async function fetchInitData() {
+  try {
+    const userId = localStorage.getItem("userId");
+
+    const [cryptoRes, cardRes, userRes] = await Promise.all([
+      fetch("https://trader-sr5j-0k7o.onrender.com/api/crypto-rate/get"),
+      fetch("https://trader-sr5j-0k7o.onrender.com/api/cards/get"),
+      userId ? fetch(`https://trader-sr5j-0k7o.onrender.com/api/users/get/${userId}`) : Promise.resolve(null)
+    ]);
+
+    const cryptoJson = await cryptoRes.json();
+    const cardJson = await cardRes.json();
+
+    cryptoRates = toArrayMaybe(cryptoJson);
+    cardRates = toArrayMaybe(cardJson);
+    if (userRes) userData = await userRes.json();
+
+
+    populateAllSelects();
+    updateBankRateDisplay();
+    updateGiftRateDisplay();
+  } catch (err) {
+    console.error("Error fetching init data:", err);
+  }
+}
+
+/* ======= populate selects ======= */
+function populateAllSelects() {
+  populateCardSelect("bankCardName");
+  populateCardSelect("giftCardName");
+  populateCryptoSelect("giftCrypto");
+}
+
+function populateCardSelect(selectId) {
+  const sel = document.getElementById(selectId);
+  if (!sel) return;
+  sel.innerHTML = "<option value=''>Select Card Name</option>";
+  cardRates.forEach(card => {
+    const opt = document.createElement("option");
+    opt.value = card.name || "";
+    opt.textContent = card.name || "(unknown)";
+    sel.appendChild(opt);
+  });
+
+  if (!sel.dataset.changeHandlerAttached) {
+    if (selectId === "bankCardName") sel.addEventListener("change", onBankCardNameChange);
+    else if (selectId === "giftCardName") sel.addEventListener("change", onGiftCardNameChange);
+    sel.dataset.changeHandlerAttached = "1";
+  }
+}
+
+function populateCryptoSelect(selectId) {
+  const sel = document.getElementById(selectId);
+  if (!sel) return;
+  sel.innerHTML = "<option value=''>Select Crypto</option>";
+  cryptoRates.forEach(c => {
+    const opt = document.createElement("option");
+    opt.value = c.symbol || "";
+    opt.textContent = `${c.symbol || ""}${c.name ? " — " + c.name : ""}`;
+    sel.appendChild(opt);
+  });
+  if (sel.options.length > 1) sel.selectedIndex = 1;
+  if (!sel.dataset.changeHandlerAttached) {
+    sel.addEventListener("change", onGiftCryptoChange);
+    sel.dataset.changeHandlerAttached = "1";
+  }
+}
+
+/* ======= type -> subtype population ======= */
+function onBankCardNameChange(e) {
+  const name = e.target.value;
+  const bankCardType = document.getElementById("bankCardType");
+  if (!bankCardType) return;
+  bankCardType.innerHTML = "<option value=''>Select Card Type</option>";
+  if (!name) return;
+
+  const card = cardRates.find(c => String(c.name).toLowerCase() === String(name).toLowerCase());
+  if (!card || !Array.isArray(card.types)) return;
+
+  const seen = new Set();
+  card.types.forEach((t) => {
+    // build label (prefer t.type when it already contains "+" like "50+")
+    const label = (t.type && /\d+\+/.test(String(t.type)))
+      ? String(t.type).trim()
+      : [t.country, t.type, t.minAmount ? t.minAmount + "+" : null].filter(Boolean).join(" ").trim();
+
+    if (!label || seen.has(label)) return;
+    seen.add(label);
+
+    const opt = document.createElement("option");
+    opt.value = label;
+    opt.textContent = label;
+
+    // 1) prefer explicit numeric minAmount if provided
+    let impliedMin = (t.minAmount != null && String(t.minAmount).trim() !== "") ? Number(t.minAmount) : null;
+
+    // 2) attempt to extract from t.type (e.g. "UK Physical 50+")
+    if (impliedMin == null && t.type) {
+      const m = String(t.type).match(/(\d+(\.\d+)?)\+/);
+      if (m) impliedMin = Number(m[1]);
+    }
+
+    // 3) attempt to extract from the final label (covers when we constructed label using minAmount or the number sits elsewhere)
+    if (impliedMin == null && label) {
+      const m2 = String(label).match(/(\d+(\.\d+)?)\+/);
+      if (m2) impliedMin = Number(m2[1]);
+    }
+
+    // store min as a string (empty if none)
+    opt.dataset.min = (impliedMin != null && !isNaN(impliedMin)) ? String(impliedMin) : "";
+
+    opt.dataset.rate = t.rate ?? t.exchangeRate ?? t.rateInNGN ?? "";
+    bankCardType.appendChild(opt);
+  });
+
+  bankCardType.selectedIndex = 0;
+  updateBankRateDisplay();
+}
+
+
+
+
+function updateBankRateDisplay() {
+  const pane = document.getElementById("bank-transfer-tab-pane");
+  if (!pane) return;
+
+  const amountEl = document.getElementById("bankAmount");
+  const amount = parseFloat(amountEl?.value || 0);
+  const name = document.getElementById("bankCardName")?.value;
+  const typeSelect = document.getElementById("bankCardType");
+  const type = typeSelect?.value;
+  if (!name || type == null) {
+    // clear display
+    const rateBox = pane.querySelector(".main-title");
+    if (rateBox) rateBox.innerText = "";
+    if (amountEl) amountEl.removeAttribute("min");
+    return;
+  }
+
+  // read min and rate from selected <option> dataset if possible
+  const selectedOption = typeSelect?.options[typeSelect.selectedIndex];
+  const minFromOpt = selectedOption?.dataset?.min;
+  const rateFromOpt = selectedOption?.dataset?.rate;
+
+  const minAmount = parseMin(minFromOpt);
+  if (minAmount && amountEl) {
+    // set input min for UX + prevent mobile keyboard from allowing lower values
+    amountEl.setAttribute("min", String(minAmount));
+  } else if (amountEl) {
+    amountEl.removeAttribute("min");
+  }
+
+  // If amount exists and is below min show message and disable submit button
+  const bankBtn = document.getElementById("bankSubmitBtn");
+  if (minAmount && amount && amount < minAmount) {
+    const rateBox = pane.querySelector(".main-title");
+    if (rateBox) rateBox.innerText = `Minimum amount for this card type is ${minAmount}`;
+    if (bankBtn) bankBtn.disabled = true;
+    return;
+  } else if (bankBtn) {
+    bankBtn.disabled = false;
+  }
+
+  // compute rate: prefer dataset, otherwise fall back to cardRates lookup
+  let rate = Number(rateFromOpt || 0) || 0;
+
+  if (!rate) {
+    // fallback: find card/type in cardRates by label
+    const card = cardRates.find(c => String(c.name).toLowerCase() === String(name).toLowerCase());
+    if (card && Array.isArray(card.types)) {
+      const selected = card.types.find(t => {
+        const val = [t.country, t.type, t.minAmount ? t.minAmount + "+" : null].filter(Boolean).join(" ").trim().toLowerCase();
+        return val === String(type).toLowerCase() || (t.type && String(t.type).trim().toLowerCase() === String(type).toLowerCase());
+      });
+      rate = Number(selected?.rate ?? selected?.exchangeRate ?? selected?.rateInNGN ?? 0) || rate;
+    }
+  }
+
+  const ngn = (Number(amount) || 0) * rate;
+  const rateBox = pane.querySelector(".main-title");
+  if (rateBox) {
+    rateBox.innerText = `${amount || 0} / ₦${rate.toLocaleString()} = ₦${ngn.toLocaleString()} NGN`;
+  }
+}
+
+
+
+
+
+/* ======= GIFT CARD TAB ======= */
+function onGiftCardNameChange(e) {
+  const name = e.target.value;
+  const giftCardType = document.getElementById("giftCardType");
+  if (!giftCardType) return;
+  giftCardType.innerHTML = "<option value=''>Select Type</option>";
+  if (!name) return;
+
+  const card = cardRates.find(c => String(c.name).toLowerCase() === String(name).toLowerCase());
+  if (!card || !Array.isArray(card.types)) return;
+
+  const seen = new Set();
+  card.types.forEach((t) => {
+    const label = (t.type && /\d+\+/.test(String(t.type)))
+      ? String(t.type).trim()
+      : [t.country, t.type, t.minAmount ? t.minAmount + "+" : null].filter(Boolean).join(" ").trim();
+
+    if (!label || seen.has(label)) return;
+    seen.add(label);
+
+    const opt = document.createElement("option");
+    opt.value = label;
+    opt.textContent = label;
+
+    let impliedMin = (t.minAmount != null && String(t.minAmount).trim() !== "") ? Number(t.minAmount) : null;
+
+    if (impliedMin == null && t.type) {
+      const m = String(t.type).match(/(\d+(\.\d+)?)\+/);
+      if (m) impliedMin = Number(m[1]);
+    }
+
+    if (impliedMin == null && label) {
+      const m2 = String(label).match(/(\d+(\.\d+)?)\+/);
+      if (m2) impliedMin = Number(m2[1]);
+    }
+
+    opt.dataset.min = (impliedMin != null && !isNaN(impliedMin)) ? String(impliedMin) : "";
+    opt.dataset.rate = t.rate ?? t.exchangeRate ?? t.rateInNGN ?? "";
+    giftCardType.appendChild(opt);
+  });
+
+  giftCardType.selectedIndex = 0;
+  updateGiftRateDisplay();
+}
+
+
+
+
+
+function updateGiftRateDisplay() {
+  const pane = document.getElementById("gift-card-tab-pane");
+  if (!pane) return;
+
+  const amountEl = document.getElementById("giftAmount");
+  const amount = parseFloat(amountEl?.value || 0);
+  const giftCardName = document.getElementById("giftCardName")?.value;
+  const typeSelect = document.getElementById("giftCardType");
+  const type = typeSelect?.value;
+  const giftCryptoSel = document.getElementById("giftCrypto");
+  const cryptoSymbol = giftCryptoSel ? giftCryptoSel.value : (cryptoRates[0]?.symbol || "");
+
+  if (!giftCardName || type == null) {
+    const r = pane.querySelector(".main-title");
+    if (r) r.innerText = "";
+    if (amountEl) amountEl.removeAttribute("min");
+    return;
+  }
+
+  const selectedOption = typeSelect?.options[typeSelect.selectedIndex];
+  const minFromOpt = selectedOption?.dataset?.min;
+  const rateFromOpt = selectedOption?.dataset?.rate;
+  const minAmount = parseMin(minFromOpt);
+
+  if (minAmount && amountEl) amountEl.setAttribute("min", String(minAmount));
+  else if (amountEl) amountEl.removeAttribute("min");
+
+  const giftBtn = document.getElementById("giftSubmitBtn");
+  if (minAmount && amount && amount < minAmount) {
+    const rateBox = pane.querySelector(".main-title");
+    if (rateBox) rateBox.innerText = `Minimum amount for this card type is ${minAmount}`;
+    if (giftBtn) giftBtn.disabled = true;
+    return;
+  } else if (giftBtn) {
+    giftBtn.disabled = false;
+  }
+
+  // Determine rate — prefer option dataset, else fallback to crypto or types
+  let rate = Number(rateFromOpt || 0) || 0;
+  if (!rate) {
+    const card = cardRates.find(c => String(c.name).toLowerCase() === String(giftCardName).toLowerCase());
+    if (card && Array.isArray(card.types)) {
+      const selected = card.types.find(t => {
+        const val = [t.country, t.type, t.minAmount ? t.minAmount + "+" : null].filter(Boolean).join(" ").trim().toLowerCase();
+        return val === String(type).toLowerCase() || (t.type && String(t.type).trim().toLowerCase() === String(type).toLowerCase());
+      });
+      rate = Number(selected?.rate ?? selected?.exchangeRate ?? selected?.rateInNGN ?? 0) || rate;
+    }
+  }
+
+  // If still no per-type rate, use crypto rate
+  if (!rate) {
+    const coin = cryptoRates.find(c => String(c.symbol).toLowerCase() === String(cryptoSymbol).toLowerCase());
+    rate = Number(coin?.rateInNGN) || 0;
+  }
+
+  const ngn = (Number(amount) || 0) * rate;
+  const rateBox = pane.querySelector(".main-title");
+  if (rateBox) {
+    rateBox.innerText = `${amount || 0} / ₦${rate.toLocaleString()} = ₦${ngn.toLocaleString()} NGN`;
+  }
+}
+
+
+
+
+function onGiftCryptoChange() {
+  updateGiftRateDisplay();
+}
+
+
+
+/* attach input listeners (single place) */
+function attachInputListenersOnce() {
+  // When true we auto-correct user input to the min value.
+  // This ensures users cannot submit less than the minimum.
+  const clampIfUnderMin = true;
+
+  function enforceMinFor(selectEl, amountEl, paneId, submitBtnId) {
+    if (!selectEl || !amountEl) return;
+
+    function getSelectedMin() {
+      const opt = selectEl.options[selectEl.selectedIndex];
+      return parseMin(opt?.dataset?.min);
+    }
+
+    function showMinMessage(min) {
+      const rateBox = document.getElementById(paneId)?.querySelector(".main-title");
+      if (!rateBox) return;
+      rateBox.innerText = `Minimum amount for this card type is ${min}`;
+    }
+
+    function clearMinMessage() {
+      const rateBox = document.getElementById(paneId)?.querySelector(".main-title");
+      if (!rateBox) return;
+      // only clear if it specifically contains a minimum message
+      if (rateBox.innerText && rateBox.innerText.startsWith("Minimum amount for this card type")) {
+        rateBox.innerText = "";
+      }
+    }
+
+    // called when select changes: set min attribute and enforce immediately
+    function handleSelectChange() {
+      const min = getSelectedMin();
+      if (min) amountEl.setAttribute("min", String(min));
+      else amountEl.removeAttribute("min");
+
+      // enforce right away
+      const val = Number(amountEl.value || 0);
+      const btn = document.getElementById(submitBtnId);
+
+      if (min && val > 0 && val < min) {
+        if (clampIfUnderMin) {
+          amountEl.value = String(min);
+          clearMinMessage();
+          if (btn) btn.disabled = false;
+        } else {
+          showMinMessage(min);
+          if (btn) btn.disabled = true;
+        }
+      } else {
+        clearMinMessage();
+        if (btn) btn.disabled = false;
+      }
+
+      // trigger rate update
+      if (paneId === "bank-transfer-tab-pane") updateBankRateDisplay();
+      else updateGiftRateDisplay();
+    }
+
+    // called on user typing / paste
+    function handleAmountInput() {
+      const min = getSelectedMin();
+      const valRaw = amountEl.value;
+      // allow empty input
+      if (valRaw === "" || valRaw === null) {
+        // enable submit only if no min or empty (user hasn't entered yet)
+        const btn = document.getElementById(submitBtnId);
+        if (btn) btn.disabled = false;
+        clearMinMessage();
+        return;
+      }
+      const val = Number(valRaw);
+      const btn = document.getElementById(submitBtnId);
+
+      if (min && val > 0 && val < min) {
+        if (clampIfUnderMin) {
+          // auto-correct immediately
+          amountEl.value = String(min);
+          clearMinMessage();
+          if (btn) btn.disabled = false;
+        } else {
+          showMinMessage(min);
+          if (btn) btn.disabled = true;
+        }
+      } else {
+        clearMinMessage();
+        if (btn) btn.disabled = false;
+      }
+
+      // update rate live
+      if (paneId === "bank-transfer-tab-pane") updateBankRateDisplay();
+      else updateGiftRateDisplay();
+    }
+
+    // enforce again on blur (final check)
+    function handleBlur() {
+      const min = getSelectedMin();
+      const val = Number(amountEl.value || 0);
+      const btn = document.getElementById(submitBtnId);
+      if (min && val > 0 && val < min) {
+        if (clampIfUnderMin) amountEl.value = String(min);
+        else {
+          showMinMessage(min);
+          if (btn) btn.disabled = true;
+        }
+      }
+    }
+
+    // attach listeners (remove first to avoid duplicates)
+    selectEl.removeEventListener('change', handleSelectChange);
+    selectEl.addEventListener('change', handleSelectChange);
+
+    amountEl.removeEventListener('input', handleAmountInput);
+    amountEl.addEventListener('input', handleAmountInput);
+
+    amountEl.removeEventListener('blur', handleBlur);
+    amountEl.addEventListener('blur', handleBlur);
+
+    // apply initially
+    handleSelectChange();
+  }
+
+  // BANK pane
+  const bankPane = document.getElementById("bank-transfer-tab-pane");
+  if (bankPane && !bankPane.dataset.inputAttached) {
+    bankPane.dataset.inputAttached = "1";
+    // keep existing behaviour: update display when pane inputs change
+    bankPane.addEventListener("input", updateBankRateDisplay);
+
+    const bankTypeSel = document.getElementById("bankCardType");
+    const bankAmountEl = document.getElementById("bankAmount");
+    enforceMinFor(bankTypeSel, bankAmountEl, "bank-transfer-tab-pane", "bankSubmitBtn");
+  }
+
+  // GIFT pane
+  const giftPane = document.getElementById("gift-card-tab-pane");
+  if (giftPane && !giftPane.dataset.inputAttached) {
+    giftPane.dataset.inputAttached = "1";
+    giftPane.addEventListener("input", updateGiftRateDisplay);
+
+    const giftTypeSel = document.getElementById("giftCardType");
+    const giftAmountEl = document.getElementById("giftAmount");
+    enforceMinFor(giftTypeSel, giftAmountEl, "gift-card-tab-pane", "giftSubmitBtn");
+  }
+}
+
+
+/* ======= calculations ======= */
+function calculateBankRate(amount, cardName, cardType) {
+  if (!Array.isArray(cardRates) || cardRates.length === 0) return 0;
+  if (!cardName || !cardType) return 0;
+  const card = cardRates.find(c => String(c.name).toLowerCase() === String(cardName).toLowerCase());
+  if (!card || !Array.isArray(card.types)) return 0;
+  const selected = card.types.find(t => {
+    const key = (t.country || t.currency || t.type || "").toString().toLowerCase();
+    return key === String(cardType).toLowerCase();
+  });
+  if (!selected) return 0;
+  const rate = Number(selected.rate) || 0;
+  return amount * rate;
+}
+
+function calculateCryptoRate(amount, symbol) {
+  if (!Array.isArray(cryptoRates) || cryptoRates.length === 0) return 0;
+  if (!symbol) return 0;
+  const coin = cryptoRates.find(c => String(c.symbol).toLowerCase() === String(symbol).toLowerCase());
+  if (!coin) return 0;
+  const rateInNGN = Number(coin.rateInNGN) || 0;
+  return amount * rateInNGN;
+}
+
+
+
+// ----------------- BANK TRADE (fixed) -----------------
+async function doBankSubmit(button) {
+  if (isSubmittingBank) return;
+  isSubmittingBank = true;
+
+  const originalText = button.innerHTML;
+  button.disabled = true;
+  button.innerHTML = '<i class="my-icon icon-spin"></i> Trading...';
+
+  try {
+    const typeVal = document.getElementById("bankCardName")?.value?.trim() || "";
+    const amountVal = parseFloat(document.getElementById("bankAmount")?.value || "0");
+    const currencyVal = document.getElementById("bankCardType")?.value?.trim() || "";
+    const userDescriptionVal = document.getElementById("bankDescription")?.value?.trim() || "";
+    const phoneNumberVal = document.getElementById("bankPhone")?.value?.trim() || "";
+
+    // check min before proceeding
+    const bankTypeSelect = document.getElementById("bankCardType");
+    const selectedOption = bankTypeSelect?.options[bankTypeSelect.selectedIndex];
+    const minRequired = parseMin(selectedOption?.dataset?.min);
+    if (minRequired && amountVal < minRequired) {
+      alert(`Minimum amount for this card type is ${minRequired}. Please increase your amount.`);
+      return;
+    }
+
+    // collect card numbers (inputs may be named cardNumbers[] but we append as "cardNumbers")
+    const cardNumbers = Array.from(
+      document.querySelectorAll("#cardNumbersWrapper input[name='cardNumbers[]']")
+    )
+      .map(input => input.value.trim())
+      .filter(Boolean);
+
+    if (cardNumbers.length === 0) {
+      alert("Please enter at least one card number.");
+      return;
+    }
+
+    // calculate exchangeRate and ngnAmount
+    let exchangeRateVal = 0;
+    let ngnAmountVal = 0;
+    const card = cardRates.find(c => String(c.name).toLowerCase() === String(typeVal).toLowerCase());
+    if (card?.types) {
+      const subtype = card.types.find(t =>
+        (t.country || t.currency || t.type || "").toLowerCase() === currencyVal.toLowerCase()
+      );
+      if (subtype) {
+        exchangeRateVal = Number(subtype.rate) || 0;
+        ngnAmountVal = amountVal * exchangeRateVal;
+      }
+    }
+    if (!exchangeRateVal || ngnAmountVal <= 0) {
+      alert("Unable to calculate NGN amount. Please check your card and type.");
+      return;
+    }
+
+    // images: prefer preview-managed selectedFiles, else file input
+    const bankFileInput = document.getElementById("rateFileBank");
+    const imgs = (typeof selectedFiles !== "undefined" && selectedFiles.length)
+      ? selectedFiles
+      : (bankFileInput?.files?.length ? Array.from(bankFileInput.files) : []);
+
+    if (!imgs.length) {
+      alert("Please upload at least one image (proof).");
+      return;
+    }
+
+    // build payload
+    const formData = new FormData();
+    formData.append("type", typeVal);
+    formData.append("amount", String(amountVal));
+    formData.append("currency", currencyVal);
+    formData.append("userDescription", userDescriptionVal);
+    formData.append("phoneNumber", phoneNumberVal);
+    formData.append("paymentMethod", "bank");
+    formData.append("exchangeRate", String(exchangeRateVal));
+    formData.append("ngnAmount", String(ngnAmountVal));
+
+    // append cardNumbers as repeated "cardNumbers" entries (server receives req.body.cardNumbers array)
+    cardNumbers.forEach(num => formData.append("cardNumbers", num));
+
+    // user bank info
+    formData.append("bankName", userData?.bankName || "");
+    formData.append("accountName", userData?.accountName || "");
+    formData.append("accountNumber", userData?.accountNumber || "");
+
+    // user id
+    const userId = localStorage.getItem("userId") || "";
+    formData.append("user", userId);
+
+    // attach files under key "images"
+    imgs.forEach(file => formData.append("images", file));
+
+    // debug (optional)
+    // for (const pair of formData.entries()) console.log(pair[0], pair[1]);
+
+    const res = await fetch("https://trader-sr5j-0k7o.onrender.com/api/gift-cards/create", {
+      method: "POST",
+      body: formData
+    });
+
+    const data = await res.json();
+    if (!res.ok) throw new Error(`${res.status} - ${data.message || "Failed to submit trade"}`);
+
+    alert(`Bank trade submitted! ₦${ngnAmountVal.toLocaleString()} NGN`);
+    const modalEl = document.getElementById("statusModalPay");
+    if (modalEl && typeof bootstrap !== "undefined") {
+      bootstrap.Modal.getOrCreateInstance(modalEl).show();
+    }
+    fetchStatus();
+  } catch (err) {
+    console.error(err);
+    alert(err.message || "Failed to submit bank trade");
+  } finally {
+    isSubmittingBank = false;
+    button.disabled = false;
+    button.innerHTML = originalText;
+  }
+}
+
+
+// ----------------- GIFT TRADE (fixed) -----------------
+async function doGiftSubmit(button) {
+  if (isSubmittingGift) return;
+  isSubmittingGift = true;
+
+  const originalText = button.innerHTML;
+  button.disabled = true;
+  button.innerHTML = '<i class="my-icon icon-spin"></i> Trading...';
+
+  try {
+    const typeVal = document.getElementById("giftCardName")?.value?.trim() || "";
+    const amountVal = parseFloat(document.getElementById("giftAmount")?.value || "0");
+    const currencyVal = document.getElementById("giftCardType")?.value?.trim() || "";
+    const userDescriptionVal = document.getElementById("giftDescription")?.value?.trim() || "";
+    const phoneNumberVal = document.getElementById("giftPhone")?.value?.trim() || "";
+    const walletAddressVal =
+      document.getElementById("walletAddress")?.value?.trim() || userData?.walletAddress || "";
+    const cryptoSymbol =
+      document.getElementById("giftCrypto")?.value?.trim() || (cryptoRates[0]?.symbol || "");
+
+    // check min
+    const giftTypeSelect = document.getElementById("giftCardType");
+    const selOpt = giftTypeSelect?.options[giftTypeSelect.selectedIndex];
+    const minReq = parseMin(selOpt?.dataset?.min);
+    if (minReq && amountVal < minReq) {
+      alert(`Minimum amount for this card type is ${minReq}. Please increase your amount.`);
+      return;
+    }
+
+    // card numbers
+    const giftCardNumbers = Array.from(
+      document.querySelectorAll("#giftCardNumbersWrapper input[name='giftCardNumbers[]']")
+    )
+      .map(input => input.value.trim())
+      .filter(Boolean);
+
+    if (giftCardNumbers.length === 0) {
+      alert("Please enter at least one gift card number.");
+      return;
+    }
+
+    // rates
+    const coin = cryptoRates.find(c => String(c.symbol).toLowerCase() === cryptoSymbol.toLowerCase());
+    const exchangeRateVal = coin ? Number(coin.rateInNGN) || 0 : 0;
+    const ngnAmountVal = amountVal * exchangeRateVal;
+    const cryptoPayoutVal = exchangeRateVal > 0 ? ngnAmountVal / exchangeRateVal : amountVal;
+
+    // images
+    const giftFileInput = document.getElementById("rateFileCard");
+    const imgs = giftSelectedFiles && giftSelectedFiles.length
+  ? giftSelectedFiles
+  : (giftFileInput?.files?.length ? Array.from(giftFileInput.files) : []);
+
+if (!imgs.length) {
+  alert("Please upload at least one image of the gift card.");
+  return;
+}
+
+
+    // build payload
+    const formData = new FormData();
+    formData.append("type", typeVal);
+    formData.append("amount", String(amountVal));
+    formData.append("currency", currencyVal);
+    formData.append("userDescription", userDescriptionVal);
+    formData.append("phoneNumber", phoneNumberVal);
+    formData.append("paymentMethod", "crypto");
+    formData.append("walletAddress", walletAddressVal);
+    formData.append("cryptoSymbol", cryptoSymbol);
+    formData.append("exchangeRate", String(exchangeRateVal));
+    formData.append("ngnAmount", String(ngnAmountVal));
+    formData.append("cryptoPayout", String(cryptoPayoutVal));
+
+    // append cardNumbers (use "cardNumbers" key — server expects req.body.cardNumbers)
+    giftCardNumbers.forEach(num => formData.append("cardNumbers", num));
+
+    // user id
+    const userId = localStorage.getItem("userId") || "";
+    formData.append("user", userId);
+
+    // attach files under key "images"
+    imgs.forEach(file => formData.append("images", file));
+
+    // debug (optional)
+    // for (const pair of formData.entries()) console.log(pair[0], pair[1]);
+
+    const res = await fetch("https://trader-sr5j-0k7o.onrender.com/api/gift-cards/create", {
+      method: "POST",
+      body: formData
+    });
+
+    const data = await res.json();
+    if (!res.ok) throw new Error(`${res.status} - ${data.message || "Failed to submit trade"}`);
+
+    alert(`Gift trade submitted! ₦${ngnAmountVal.toLocaleString()} NGN`);
+    const modalEl = document.getElementById("statusModalTrade");
+    if (modalEl && typeof bootstrap !== "undefined") {
+      bootstrap.Modal.getOrCreateInstance(modalEl).show();
+    }
+    fetchStatus();
+  } catch (err) {
+    console.error(err);
+    alert(err.message || "Failed to submit gift trade");
+  } finally {
+    isSubmittingGift = false;
+    button.disabled = false;
+    button.innerHTML = originalText;
+  }
+}
+
+
+
+
+/* ======= STATUS fetch ======= */
+async function fetchStatus() {
+  try {
+    const res = await fetch("https://trader-sr5j-0k7o.onrender.com/api/gift-cards/get");
+    const result = await res.json();
+
+    if (!result.success || !Array.isArray(result.data) || result.data.length === 0) return;
+
+    // always get the newest trade
+    const latest = result.data.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt))[0];
+
+    let circle, text, feedback;
+    if (latest.paymentMethod === "bank") {
+      circle = document.getElementById("statusCirclePay");
+      text = document.getElementById("statusTextPay");
+      feedback = document.getElementById("statusFeedbackPay");
+    } else if (latest.paymentMethod === "crypto") {
+      circle = document.getElementById("statusCircleTrade");
+      text = document.getElementById("statusTextTrade");
+      feedback = document.getElementById("statusFeedbackTrade");
+    }
+
+    if (!circle || !text || !feedback) return;
+
+    // safely extract company feedback
+    const fb = latest.companyFeedback ? String(latest.companyFeedback) : null;
+
+    if (latest.status === "completed" || latest.status === "successful") {
+      // ✅ green success
+      circle.className = "status-circle success";
+      circle.innerHTML = '<i class="bi bi-check-circle-fill"></i>';
+      text.innerText = "Payment Completed!";
+      feedback.innerText = fb || "Your payment has been successfully processed.";
+    } else if (latest.status === "pending") {
+      // ⚠️ yellow pending
+      circle.className = "status-circle pending";
+      circle.innerHTML = '<i class="bi bi-clock spin"></i>';
+      text.innerText = "Payment Pending...";
+      feedback.innerText = fb || "Your trade is being processed.";
+    } else if (latest.status === "failed") {
+      // ❌ red failed — always show company feedback if present
+      circle.className = "status-circle failed";
+      circle.innerHTML = '<i class="bi bi-x-circle"></i>';
+      text.innerText = "Payment Failed!";
+      feedback.innerText = fb || "Something went wrong. Please try again.";
+    }
+  } catch (err) {
+    console.error("Error fetching status:", err);
+  }
+}
+
+/* ======= centralized DOMContentLoaded initialization (only once) ======= */
+document.addEventListener("DOMContentLoaded", () => {
+  fetchInitData();
+  attachInputListenersOnce();
+  // ✅ grab button elements here
+  const bankBtn = document.getElementById("bankSubmitBtn");
+  const giftBtn = document.getElementById("giftSubmitBtn");
+
+  // ✅ get userId from localStorage
+  const userId = localStorage.getItem("userId");
+
+  if (!userId) {
+    // Change both buttons to "Sign In"
+    if (bankBtn) {
+      bankBtn.innerHTML = '<i class="my-icon icon-pay-mony"></i> Sign In';
+      bankBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        window.location.href = "signin.html";
+      });
+    }
+
+    if (giftBtn) {
+      giftBtn.innerHTML = '<i class="my-icon icon-exchange"></i> Sign In';
+      giftBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        window.location.href = "signin.html";
+      });
+    }
+  } else {
+    // Keep Trade behavior if logged in
+    if (bankBtn) {
+      bankBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        doBankSubmit(bankBtn);
+      });
+    }
+
+    if (giftBtn) {
+      giftBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        doGiftSubmit(giftBtn);
+      });
+    }
+  }
+
+  // === image previews ===
+  const bankFile = document.getElementById("rateFileBank");
+  if (bankFile && !bankFile.dataset.changeHandlerAttached) {
+    bankFile.addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (file) {
+
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const preview = document.getElementById("bankProofPreview");
+          if (preview) {
+            preview.src = ev.target.result;
+            preview.style.display = "block";
+          }
+        };
+        reader.readAsDataURL(file);
+      }
+    });
+    bankFile.dataset.changeHandlerAttached = "1";
+  }
+
+  const giftFile = document.getElementById("rateFileCard");
+  if (giftFile && !giftFile.dataset.changeHandlerAttached) {
+    giftFile.addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (file) {
+
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const preview = document.getElementById("giftCardPreview");
+          if (preview) {
+            preview.src = ev.target.result;
+            preview.style.display = "block";
+          }
+        };
+        reader.readAsDataURL(file);
+      }
+    });
+    giftFile.dataset.changeHandlerAttached = "1";
+  }
+
+  // initial polling (optional)
+  setInterval(fetchStatus, 10000);
+});
+</script>
+
+
+</body>
+
+</html>

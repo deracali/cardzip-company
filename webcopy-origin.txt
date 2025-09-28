@@ -1,0 +1,440 @@
+Uri: https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Manrope:wght@400;500;600;700&family=Marcellus&family=Oswald:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap
+File Name: C:\test\itcroctheme.com\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Ck8qZG40F9JadbnoEwAfJthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Ck8qZG40F9JadbnoEwAfJthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Ck8qZG40F9JadbnoEwAkJxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Ck8qZG40F9JadbnoEwAkJxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Ck8qZG40F9JadbnoEwAopxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Ck8qZG40F9JadbnoEwAopxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Ck8qZG40F9JadbnoEwARZthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Ck8qZG40F9JadbnoEwARZthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CkcqZG40F9JadbnoEwAfJthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CkcqZG40F9JadbnoEwAfJthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CkcqZG40F9JadbnoEwAkJxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CkcqZG40F9JadbnoEwAkJxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CkcqZG40F9JadbnoEwAopxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CkcqZG40F9JadbnoEwAopxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CkcqZG40F9JadbnoEwARZthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CkcqZG40F9JadbnoEwARZthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Cl0qZG40F9JadbnoEwAfJthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Cl0qZG40F9JadbnoEwAfJthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Cl0qZG40F9JadbnoEwAkJxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Cl0qZG40F9JadbnoEwAkJxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Cl0qZG40F9JadbnoEwAopxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Cl0qZG40F9JadbnoEwAopxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Cl0qZG40F9JadbnoEwARZthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Cl0qZG40F9JadbnoEwARZthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Cl8qZG40F9JadbnoEwAfJthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Cl8qZG40F9JadbnoEwAfJthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Cl8qZG40F9JadbnoEwAkJxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Cl8qZG40F9JadbnoEwAkJxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Cl8qZG40F9JadbnoEwAopxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Cl8qZG40F9JadbnoEwAopxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Cl8qZG40F9JadbnoEwARZthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Cl8qZG40F9JadbnoEwARZthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8ClcqZG40F9JadbnoEwAfJthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8ClcqZG40F9JadbnoEwAfJthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8ClcqZG40F9JadbnoEwAkJxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8ClcqZG40F9JadbnoEwAkJxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8ClcqZG40F9JadbnoEwAopxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8ClcqZG40F9JadbnoEwAopxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8ClcqZG40F9JadbnoEwARZthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8ClcqZG40F9JadbnoEwARZthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8ClsqZG40F9JadbnoEwAfJthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8ClsqZG40F9JadbnoEwAfJthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8ClsqZG40F9JadbnoEwAkJxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8ClsqZG40F9JadbnoEwAkJxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8ClsqZG40F9JadbnoEwAopxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8ClsqZG40F9JadbnoEwAopxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8ClsqZG40F9JadbnoEwARZthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8ClsqZG40F9JadbnoEwARZthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Cm8qZG40F9JadbnoEwAfJthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Cm8qZG40F9JadbnoEwAfJthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Cm8qZG40F9JadbnoEwAkJxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Cm8qZG40F9JadbnoEwAkJxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Cm8qZG40F9JadbnoEwAopxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Cm8qZG40F9JadbnoEwAopxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8Cm8qZG40F9JadbnoEwARZthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8Cm8qZG40F9JadbnoEwARZthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAfJthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAfJthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAkJxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAkJxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAopxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAopxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwARZthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwARZthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CncqZG40F9JadbnoEwAfJthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CncqZG40F9JadbnoEwAfJthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CncqZG40F9JadbnoEwAkJxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CncqZG40F9JadbnoEwAkJxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CncqZG40F9JadbnoEwAopxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CncqZG40F9JadbnoEwAopxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CncqZG40F9JadbnoEwARZthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CncqZG40F9JadbnoEwARZthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CnMqZG40F9JadbnoEwAfJthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CnMqZG40F9JadbnoEwAfJthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CnMqZG40F9JadbnoEwAkJxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CnMqZG40F9JadbnoEwAkJxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CnMqZG40F9JadbnoEwAopxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CnMqZG40F9JadbnoEwAopxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CnMqZG40F9JadbnoEwARZthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CnMqZG40F9JadbnoEwARZthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqpG40F9JadbnoEwAfJthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqpG40F9JadbnoEwAfJthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqpG40F9JadbnoEwAkJxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqpG40F9JadbnoEwAkJxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqpG40F9JadbnoEwAopxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqpG40F9JadbnoEwAopxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqpG40F9JadbnoEwARZthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqpG40F9JadbnoEwARZthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqZG40F9JadbnoEwAfJthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqZG40F9JadbnoEwAfJthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqZG40F9JadbnoEwAkJxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqZG40F9JadbnoEwAkJxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqZG40F9JadbnoEwAopxhTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqZG40F9JadbnoEwAopxhTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/dmsans/v16/rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqZG40F9JadbnoEwARZthTg.ttf
+File Name: C:\test\itcroctheme.com\s\dmsans\v16\rP2tp2ywxg089UriI5-g4vlH9VoD8CnsqZG40F9JadbnoEwARZthTg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v19/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4aE-_F.ttf
+File Name: C:\test\itcroctheme.com\s\manrope\v19\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4aE-_F.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v19/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4jE-_F.ttf
+File Name: C:\test\itcroctheme.com\s\manrope\v19\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4jE-_F.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v19/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk79FO_F.ttf
+File Name: C:\test\itcroctheme.com\s\manrope\v19\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk79FO_F.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v19/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk7PFO_F.ttf
+File Name: C:\test\itcroctheme.com\s\manrope\v19\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk7PFO_F.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/marcellus/v13/wEO_EBrOk8hQLDvIAF8FUQ.ttf
+File Name: C:\test\itcroctheme.com\s\marcellus\v13\wEO_EBrOk8hQLDvIAF8FUQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/oswald/v56/TK3_WkUHHAIjg75cFRf3bXL8LICs18NvgUE.ttf
+File Name: C:\test\itcroctheme.com\s\oswald\v56\TK3_WkUHHAIjg75cFRf3bXL8LICs18NvgUE.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/oswald/v56/TK3_WkUHHAIjg75cFRf3bXL8LICs1xZogUE.ttf
+File Name: C:\test\itcroctheme.com\s\oswald\v56\TK3_WkUHHAIjg75cFRf3bXL8LICs1xZogUE.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/oswald/v56/TK3_WkUHHAIjg75cFRf3bXL8LICs1y9ogUE.ttf
+File Name: C:\test\itcroctheme.com\s\oswald\v56\TK3_WkUHHAIjg75cFRf3bXL8LICs1y9ogUE.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/oswald/v56/TK3_WkUHHAIjg75cFRf3bXL8LICs1_FvgUE.ttf
+File Name: C:\test\itcroctheme.com\s\oswald\v56\TK3_WkUHHAIjg75cFRf3bXL8LICs1_FvgUE.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v11/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_d0nNSg.ttf
+File Name: C:\test\itcroctheme.com\s\plusjakartasans\v11\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_d0nNSg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v11/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_KUnNSg.ttf
+File Name: C:\test\itcroctheme.com\s\plusjakartasans\v11\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_KUnNSg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v11/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_m07NSg.ttf
+File Name: C:\test\itcroctheme.com\s\plusjakartasans\v11\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_m07NSg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v11/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU7NSg.ttf
+File Name: C:\test\itcroctheme.com\s\plusjakartasans\v11\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU7NSg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v11/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_TknNSg.ttf
+File Name: C:\test\itcroctheme.com\s\plusjakartasans\v11\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_TknNSg.ttf
+Content Type: font/ttf
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/about.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\about.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/all-icons/myicon.css
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\all-icons\myicon.css
+Content Type: text/css
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/css/bootstrap.min.css
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\css\bootstrap.min.css
+Content Type: text/css
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/css/plugins/animate.min.css
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\css\plugins\animate.min.css
+Content Type: text/css
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/css/plugins/swiper-bundle.min.css
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\css\plugins\swiper-bundle.min.css
+Content Type: text/css
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/css/plugins/venobox.min.css
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\css\plugins\venobox.min.css
+Content Type: text/css
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/css/responsive.css
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\css\responsive.css
+Content Type: text/css
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/css/style.css
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\css\style.css
+Content Type: text/css
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/benefits/benefits-img-2.png
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\benefits\benefits-img-2.png
+Content Type: image/png
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/core-feature/v1/list-card-3.png
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\core-feature\v1\list-card-3.png
+Content Type: image/png
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/discover/v1/meet-team-img-1.jpg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\discover\v1\meet-team-img-1.jpg
+Content Type: image/jpeg
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/discover/v1/meet-team-img-2.jpg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\discover\v1\meet-team-img-2.jpg
+Content Type: image/jpeg
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/discover/v1/meet-team-img-3.jpg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\discover\v1\meet-team-img-3.jpg
+Content Type: image/jpeg
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/discover/v1/plus.jpg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\discover\v1\plus.jpg
+Content Type: image/jpeg
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/discover/v1/right-img.jpg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\discover\v1\right-img.jpg
+Content Type: image/jpeg
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/financial/v1/chart.svg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\financial\v1\chart.svg
+Content Type: image/svg+xml
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/financial/v1/dollar-img.png
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\financial\v1\dollar-img.png
+Content Type: image/png
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/financial/v1/person-img.jpg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\financial\v1\person-img.jpg
+Content Type: image/jpeg
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/financial/v1/shap-2.png
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\financial\v1\shap-2.png
+Content Type: image/png
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/logo/favicon.svg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\logo\favicon.svg
+Content Type: image/svg+xml
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/logo/icon.svg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\logo\icon.svg
+Content Type: image/svg+xml
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/logo/logo-2.svg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\logo\logo-2.svg
+Content Type: image/svg+xml
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/logo/logo-3.svg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\logo\logo-3.svg
+Content Type: image/svg+xml
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/ngm-token/video-code.jpg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\ngm-token\video-code.jpg
+Content Type: image/jpeg
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/paymenys/v2/visa_card.png
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\paymenys\v2\visa_card.png
+Content Type: image/png
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/recent-blogs/v2/recent-blog-img-1.jpg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\recent-blogs\v2\recent-blog-img-1.jpg
+Content Type: image/jpeg
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/recent-blogs/v2/recent-blog-img-2.jpg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\recent-blogs\v2\recent-blog-img-2.jpg
+Content Type: image/jpeg
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/why-they-prefer/v1/digital-visa-card.jpg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\why-they-prefer\v1\digital-visa-card.jpg
+Content Type: image/jpeg
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/why-they-prefer/v1/quick-support.jpg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\why-they-prefer\v1\quick-support.jpg
+Content Type: image/jpeg
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/assets/img/why-they-prefer/v1/the-world.jpg
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\assets\img\why-they-prefer\v1\the-world.jpg
+Content Type: image/png
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/blog-details.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\blog-details.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/blog.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\blog.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/career-opportunity.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\career-opportunity.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/contact.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\contact.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/index-2.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\index-2.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/index-3.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\index-3.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/index-4.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\index-4.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/index-5.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\index-5.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/index-6.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\index-6.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/index-7.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\index-7.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/index-8.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\index-8.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/index.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\index.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/job-post.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\job-post.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/pricing.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\pricing.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/services-details.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\services-details.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/services.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\services.html
+Content Type: text/html
+
+Uri: https://itcroctheme.com/fincatch/fincatch-html/team.html
+File Name: C:\test\itcroctheme.com\fincatch\fincatch-html\team.html
+Content Type: text/html
+
